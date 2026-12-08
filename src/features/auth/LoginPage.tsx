@@ -39,8 +39,8 @@ export function LoginPage() {
   return (
     <AuthShell
       title="Welcome back"
-      description="Sign in to your notes and diagrams."
-      footer="Forgot your password or new here? Ask an admin for an invite link."
+      description="Sign in to your personal Excalidraw studio."
+      footer="Private workspace at draw.ta-0.com."
     >
       <form onSubmit={submit} className="flex flex-col gap-3" aria-busy={busy}>
         <div className="flex flex-col gap-1.5">

@@ -18,7 +18,7 @@ export function renderMermaidPreview(source: string, apply: (value: string | nul
         securityLevel: "strict",
         theme: "base",
         suppressErrorRendering: true,
-        fontFamily: '"Inter Variable", Inter, system-ui, sans-serif',
+        fontFamily: '"Allo", system-ui, sans-serif',
         themeVariables: {
           background: "transparent",
           primaryColor: readVar("--card", dark ? "#1f1c19" : "#fffdf8"),

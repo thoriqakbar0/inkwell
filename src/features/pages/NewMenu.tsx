@@ -71,9 +71,9 @@ export function NewMenu({
       </DropdownMenuTrigger>
       <DropdownMenuContent align={align} side={side} className="w-56">
         <DropdownMenuLabel>Create</DropdownMenuLabel>
-        <KindRow kind="notes" label="Note" />
         <KindRow kind="excalidraw" label="Whiteboard" />
         <KindRow kind="drawio" label="Diagram" />
+        <KindRow kind="notes" label="Note" />
         <KindRow kind="static-site" label="HTML site" />
         <DropdownMenuSeparator />
         <Row id="file.newFolder" label="Folder" icon={FolderAddIcon} />

@@ -36,7 +36,7 @@ export function AppearanceSection() {
         <Segmented<NoteFontKind>
           ariaLabel="Note font"
           value={kind}
-          onChange={(next) => notes.setFont(next === "serif" ? "source-serif" : "inter")}
+          onChange={(next) => notes.setFont(next === "serif" ? "source-serif" : "allo")}
           options={[
             { value: "sans", label: "Sans" },
             { value: "serif", label: "Serif" },

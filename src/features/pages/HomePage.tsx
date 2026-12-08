@@ -146,10 +146,10 @@ export function HomePage() {
 
       {noProjects && noFiles ? (
         <section className="mt-12 rounded-2xl border border-dashed border-input bg-surface-2 px-6 py-10 text-center">
-          <h2 className="font-display text-2xl font-normal italic">Start with a project</h2>
+          <h2 className="font-display text-2xl font-normal italic">Start drawing</h2>
           <p className="mx-auto mt-2 max-w-md text-sm/relaxed text-muted-foreground">
-            Projects keep notes, whiteboards, diagrams and files for one piece of work together.
-            Anything you create above is saved as a loose file until you move it into a project.
+            Projects keep whiteboards, diagrams, notes and files for one piece of work together.
+            Anything you create above is saved to your library until you move it into a project.
           </p>
           <Button
             className="mt-5"

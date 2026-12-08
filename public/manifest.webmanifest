@@ -1,7 +1,7 @@
 {
-  "name": "Inkwell",
-  "short_name": "Inkwell",
-  "description": "Excalidraw, draw.io, notes and static sites — organised in folders.",
+  "name": "Draw",
+  "short_name": "Draw",
+  "description": "Personal Excalidraw studio — whiteboards, diagrams, folders, and presentations.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#121212",

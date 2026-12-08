@@ -11,12 +11,12 @@
     "build": "tsc -b && vite build",
     "typecheck": "tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.worker.json",
     "precommit:check": "pnpm check:ci && pnpm typecheck && pnpm test",
-    "deploy": "pnpm run build && wrangler deploy",
+    "deploy": "pnpm run build && cf deploy",
     "db:generate": "drizzle-kit generate",
     "db:migrations:list:local": "wrangler d1 migrations list inkwell --local",
-    "db:migrations:list:remote": "wrangler d1 migrations list inkwell --remote",
+    "db:migrations:list:remote": "cf d1 migrations list 327f9450-d7ef-4aae-8662-6fdc846ba1ec --dir ./drizzle",
     "db:migrate:local": "wrangler d1 migrations apply inkwell --local",
-    "db:migrate:remote": "wrangler d1 migrations apply inkwell --remote",
+    "db:migrate:remote": "cf d1 migrations apply 327f9450-d7ef-4aae-8662-6fdc846ba1ec --dir ./drizzle",
     "db:studio": "drizzle-kit studio",
     "cf-typegen": "wrangler types",
     "drawio:assets": "node scripts/fetch-drawio-assets.mjs",
@@ -89,6 +89,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.1",
+    "cf": "1.0.0-rc.8",
     "drizzle-kit": "^0.31.11",
     "jsdom": "^30.1.3",
     "playwright": "1.63.0",
@@ -96,7 +97,7 @@
     "typescript": "^6.0.3",
     "vite": "^8.3.1",
     "vitest": "^5.0.2",
-    "wrangler": "^4.140.0"
+    "wrangler": "^4.171.1"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm precommit:check"

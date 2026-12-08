@@ -30,7 +30,7 @@ function MermaidDiagram({ source, dark }: { source: string; dark: boolean }) {
           securityLevel: "strict",
           theme: "base",
           suppressErrorRendering: true,
-          fontFamily: '"Inter Variable", Inter, system-ui, sans-serif',
+          fontFamily: '"Allo", system-ui, sans-serif',
           flowchart: { curve: "basis", htmlLabels: true },
           themeVariables: dark
             ? {

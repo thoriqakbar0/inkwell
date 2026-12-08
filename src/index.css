@@ -1,10 +1,14 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@fontsource-variable/inter";
-@import "@fontsource-variable/fraunces/full.css";
-@import "@fontsource-variable/fraunces/full-italic.css";
 @import "@excalidraw/excalidraw/index.css";
+
+@font-face {
+  font-family: "Allo";
+  src: url("/fonts/AlloVariableFriendly.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
 
 @custom-variant dark (&:is(.dark *));
 
@@ -24,9 +28,9 @@
    ─────────────────────────────────────────────────────────────────────── */
 @theme inline {
   /* ─── Fonts ─── */
-  --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Allo", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-heading: var(--font-sans);
-  --font-display: "Fraunces Variable", "Iowan Old Style", Georgia, serif;
+  --font-display: "Allo", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* ─── shadcn semantic tokens (used by every component) ─── */
   --color-background: var(--background);
@@ -252,17 +256,13 @@
   }
 }
 
-/* ─── Display type (Fraunces) ─────────────────────────────────────────
-   Editorial serif for page/section/dialog titles, empty-state headlines
-   and the wordmark. Optical size pinned to display; SOFT rounds the
-   terminals a touch so it reads "inky" without looking hand-drawn. */
+/* ─── Display type (Allo) ─────────────────────────────────────────────
+   Display optical size (32) for page/section/dialog titles and empty-state
+   headlines. */
 @utility font-display {
   font-family: var(--font-display);
-  font-variation-settings:
-    "opsz" 72,
-    "SOFT" 50,
-    "WONK" 0;
-  letter-spacing: -0.015em;
+  font-variation-settings: "opsz" 32;
+  letter-spacing: -0.02em;
 }
 
 /* ─── FolderCard / SceneCard glyph animations ────────────────────────

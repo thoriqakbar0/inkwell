@@ -24,6 +24,9 @@ export function loadNotesFont(font: NotesEditorFont): Promise<void> {
 
   const task = (async () => {
     switch (font) {
+      case "allo":
+        // Loaded globally via @font-face in src/index.css.
+        break;
       case "inter":
         await import("@fontsource-variable/inter/index.css");
         break;

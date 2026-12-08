@@ -25,7 +25,7 @@
   --crepe-color-diff-removed: var(--destructive);
 
   --crepe-base-font-size: var(--ink-md-size, 17px);
-  --crepe-font-default: var(--ink-md-body, "Inter Variable", system-ui, sans-serif);
+  --crepe-font-default: var(--ink-md-body, var(--font-sans));
   --crepe-font-title: var(--ink-md-heading, var(--font-display));
   --crepe-font-code: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
   --crepe-shadow-1: var(--shadow-card);

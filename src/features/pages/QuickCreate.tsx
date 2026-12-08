@@ -22,9 +22,9 @@ interface Option {
 }
 
 export const QUICK_CREATE_OPTIONS: Option[] = [
-  { id: "notes", kind: "notes", label: "Note", hint: "Markdown" },
   { id: "excalidraw", kind: "excalidraw", label: "Whiteboard", hint: "Excalidraw" },
   { id: "drawio", kind: "drawio", label: "Diagram", hint: "draw.io" },
+  { id: "notes", kind: "notes", label: "Note", hint: "Markdown" },
   { id: "static-site", kind: "static-site", label: "HTML site", hint: "Static page" },
   { id: "upload", label: "Upload", hint: "Any file" },
 ];

@@ -32,6 +32,7 @@ export type NotesEditorWidth = "narrow" | "wide" | "full";
 /** "write" = WYSIWYG (Milkdown Crepe); "source" = raw Markdown (CodeMirror). */
 export type MarkdownEditorMode = "write" | "source";
 export type NotesEditorFont =
+  | "allo"
   | "inter"
   | "manrope"
   | "geist"
@@ -55,6 +56,12 @@ export interface NotesFontOption {
 }
 
 export const NOTES_FONTS: ReadonlyArray<NotesFontOption> = [
+  {
+    value: "allo",
+    label: "Allo",
+    family: "Sans",
+    stack: '"Allo", system-ui, -apple-system, "Segoe UI", sans-serif',
+  },
   {
     value: "inter",
     label: "Inter",
@@ -99,7 +106,7 @@ const FONT_STACKS = new Map(NOTES_FONTS.map((f) => [f.value, f.stack]));
 export function fontStack(value: NotesEditorFont): string {
   // Fall back to the first option (Inter, by definition the array's
   // canonical default) if a stale localStorage value is encountered.
-  return FONT_STACKS.get(value) ?? FONT_STACKS.get("inter") ?? NOTES_FONTS[0].stack;
+  return FONT_STACKS.get(value) ?? FONT_STACKS.get("allo") ?? NOTES_FONTS[0].stack;
 }
 
 const WIDTH_KEY = "inkwell:notes:width";
@@ -107,7 +114,7 @@ const FONT_KEY = "inkwell:notes:font";
 const MODE_KEY = "inkwell:markdown:mode";
 
 const DEFAULT_WIDTH: NotesEditorWidth = "narrow";
-const DEFAULT_FONT: NotesEditorFont = "inter";
+const DEFAULT_FONT: NotesEditorFont = "allo";
 const DEFAULT_MODE: MarkdownEditorMode = "write";
 
 interface NotesPreferencesValue {
