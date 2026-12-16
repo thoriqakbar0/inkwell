@@ -239,3 +239,15 @@ comfortably, and R2 has no egress fees.
 Inkwell is licensed under the [Apache License 2.0](./LICENSE). Excalidraw
 itself is MIT-licensed by the Excalidraw authors — all credit for the
 drawing experience belongs to them.
+
+## MCP access
+
+Connect a Streamable HTTP client to `/api/mcp` with an `Authorization: Bearer <token>` header.
+Set the Worker secret `MCP_ACCESS` to `<user-id>:<token>` using the account ID from
+`/api/me` and a fresh 32-byte random hex token. Keep the secret out of source control.
+Rotate it by replacing the binding and updating the client. Remove it to disable access.
+
+The token can list folders, search the latest 1,000 active files, read JSON documents
+and create Markdown, draw.io and Excalidraw files for that one account. Reads and
+creates are limited to 1 MiB per document. Binary uploads, editing, sharing and
+deletion are unavailable through MCP. Disabled accounts lose access immediately.

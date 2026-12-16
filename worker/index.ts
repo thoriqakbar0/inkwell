@@ -16,6 +16,7 @@ import filesRoutes from "./routes/files";
 import foldersRoutes from "./routes/folders";
 import invitesRoutes from "./routes/invites";
 import itemsRoutes from "./routes/items";
+import { handleMcp } from "./routes/mcp";
 import meRoutes from "./routes/me";
 import publicShareRoutes from "./routes/public-share";
 import { ownerSites, sharedSites } from "./routes/render";
@@ -34,6 +35,8 @@ app.use("/api/*", cors);
 
 // ─── Routes ──────────────────────────────────────────────────────────
 app.route("/api/auth", authRoutes);
+app.post("/api/mcp", (c) => handleMcp(c.req.raw, c.env));
+app.all("/api/mcp", () => new Response(null, { status: 405, headers: { Allow: "POST" } }));
 app.route("/api/me", meRoutes);
 app.route("/api/invites", invitesRoutes);
 app.route("/api/admin", adminRoutes);

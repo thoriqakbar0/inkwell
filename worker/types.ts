@@ -17,6 +17,7 @@ export interface Env {
   SUPER_ADMIN_EMAIL: string;
   SUPER_ADMIN_PASSWORD: string;
   SESSION_SECRET: string;
+  MCP_ACCESS?: string;
   // Vars
   ALLOWED_ORIGINS?: string;
 }
